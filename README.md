@@ -137,6 +137,19 @@ Agent configuration files to document and bootstrap workflows based on my existi
 
 ##
 
+<h3><a href="https://github.com/straysheep-dev/terminal-configs">terminal-configs</a></h3>
+
+<p align="left">
+<img src="https://img.shields.io/badge/Bash-black?logo=gnubash" alt="Bash">
+<img src="https://img.shields.io/badge/Linux-white?logo=linux&logoColor=black" alt="Linux">
+<img src="https://img.shields.io/badge/MIT-red" alt="MIT">
+<img src="https://img.shields.io/badge/GPL--3.0-green" alt="GPL-3.0">
+</p>
+
+Configuration management for terminal and shell environments.
+
+##
+
 <h3><a href="https://github.com/straysheep-dev/vagrant-configs">vagrant-configs</a></h3>
 
 <p align="left">

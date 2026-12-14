@@ -74,6 +74,8 @@ PowerShell modules and scripts used to configure windows or automate tasks. Targ
 
 A collection of ansible roles, including example playbook and inventory files, as git submodules.
 
+Roles are built from [ansible-role-template](https://github.com/straysheep-dev/ansible-role-template). [docker-configs](https://github.com/straysheep-dev/docker-configs) define the containers used for role testing in molecule.
+
 See [notes/ansible](https://straysheep.dev/notes/ansible/) and [notes/ansible-molecule](https://straysheep.dev/notes/ansible-molecule/).
 
 ##

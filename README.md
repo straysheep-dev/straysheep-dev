@@ -152,6 +152,20 @@ Configuration management for terminal and shell environments.
 
 ##
 
+<h3><a href="https://github.com/straysheep-dev/tool-configs">tool-configs</a></h3>
+
+<p align="left">
+<img src="https://img.shields.io/badge/Bash-black?logo=gnubash" alt="Bash">
+<img src="https://img.shields.io/badge/Titus-D4002A" alt="Titus">
+<img src="https://img.shields.io/badge/YARA-394EFF" alt="YARA">
+<img src="https://img.shields.io/badge/Semgrep-2BBC8A" alt="Semgrep">
+<img src="https://img.shields.io/badge/MIT-red" alt="MIT">
+</p>
+
+Platform-agnostic tool configuration files. Includes Titus and YARA rules, Semgrep configuration files, and more.
+
+##
+
 <h3><a href="https://github.com/straysheep-dev/vagrant-configs">vagrant-configs</a></h3>
 
 <p align="left">
